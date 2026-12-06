@@ -13,11 +13,8 @@ module.exports = makeMetroConfig({
   resolver: {
     enableSymlinks: true,
     extraNodeModules: {
-      'react-native-modal': path.resolve(__dirname, '../../dist/'),
+      '@itaikta/react-native-modal': path.resolve(__dirname, '../../dist/'),
     },
   },
-  watchFolders: [
-    path.join(__dirname, 'node_modules', 'react-native-modal'),
-    path.resolve(__dirname, '../..'),
-  ],
+  watchFolders: [path.resolve(__dirname, '../..')],
 });

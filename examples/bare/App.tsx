@@ -1,6 +1,6 @@
 import React, {useState} from 'react';
 import {Button, Text, View} from 'react-native';
-import ReactNativeModal from 'react-native-modal';
+import ReactNativeModal from '@itaikta/react-native-modal';
 
 function App(): React.JSX.Element {
   const [visible, setVisible] = useState<boolean>(false);
