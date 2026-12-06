@@ -1,9 +1,9 @@
-Please find the [original here](https://github.com/react-native-modal/react-native-modal)
-
 # react-native-modal
 
-[![npm version](https://badge.fury.io/js/react-native-modal.svg)](https://badge.fury.io/js/react-native-modal)
+[![npm version](https://img.shields.io/npm/v/@itaikta/react-native-modal)](https://www.npmjs.com/package/@itaikta/react-native-modal)
 [![styled with prettier](https://img.shields.io/badge/styled_with-prettier-ff69b4.svg)](https://github.com/prettier/prettier)
+
+> **Fork notice:** This project is a fork of [react-native-modal](https://github.com/react-native-modal/react-native-modal). The original repository has been abandoned, so this fork exists to continue maintaining the project. It is maintained independently; please open issues and pull requests in this repository.
 
 > If you're new to the React Native world, please notice that React Native itself offers a [<Modal /> component that works out-of-the-box](https://reactnative.dev/docs/modal).
 
@@ -27,16 +27,16 @@ The goal of `react-native-modal` is expanding the original React Native `<Modal>
 
 ## Setup
 
-This library is available on npm, install it with: `npm i react-native-modal` or `yarn add react-native-modal`.
+This library is available on npm, install it with: `npm i @itaikta/react-native-modal` or `yarn add @itaikta/react-native-modal`.
 
 ## Usage
 
 Since `react-native-modal` is an extension of the [original React Native modal](https://reactnative.dev/docs/modal.html), it works in a similar fashion.
 
-1.  Import `react-native-modal`:
+1.  Import `@itaikta/react-native-modal`:
 
 ```javascript
-import Modal from 'react-native-modal';
+import Modal from '@itaikta/react-native-modal';
 ```
 
 2.  Create a `<Modal>` component and nest its content inside of it:
@@ -83,7 +83,7 @@ Inside the modal there is another button that, when pressed, sets `isModalVisibl
 ```javascript
 import React, {useState} from 'react';
 import {Button, Text, View} from 'react-native';
-import Modal from 'react-native-modal';
+import Modal from '@itaikta/react-native-modal';
 
 function ModalTester() {
   const [isModalVisible, setModalVisible] = useState(false);

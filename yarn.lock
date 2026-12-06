@@ -305,6 +305,25 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@itaikta/react-native-modal@workspace:.":
+  version: 0.0.0-use.local
+  resolution: "@itaikta/react-native-modal@workspace:."
+  dependencies:
+    "@types/react": "npm:19.3.3"
+    husky: "npm:9.1.7"
+    postinstall: "npm:0.11.2"
+    prettier: "npm:3.10.2"
+    pretty-quick: "npm:4.2.2"
+    react: "npm:19.3.1"
+    react-native: "npm:0.88.1"
+    react-native-animatable: "npm:1.4.0"
+    typescript: "npm:7.0.2"
+  peerDependencies:
+    react: "*"
+    react-native: ">=0.70.0"
+  languageName: unknown
+  linkType: soft
+
 "@jest/schemas@npm:^29.6.3":
   version: 29.6.3
   resolution: "@jest/schemas@npm:29.6.3"
@@ -2070,25 +2089,6 @@ __metadata:
   checksum: 10c0/658f15aa3744c3d6a22a44ab4609afc4335ff06d0a200a1fba513e470ebb4bd561ab709204b3777ee53cad526f695e2b4290e057a50fcd461aca337e407fe2b1
   languageName: node
   linkType: hard
-
-"react-native-modal@workspace:.":
-  version: 0.0.0-use.local
-  resolution: "react-native-modal@workspace:."
-  dependencies:
-    "@types/react": "npm:19.3.3"
-    husky: "npm:9.1.7"
-    postinstall: "npm:0.11.2"
-    prettier: "npm:3.10.2"
-    pretty-quick: "npm:4.2.2"
-    react: "npm:19.3.1"
-    react-native: "npm:0.88.1"
-    react-native-animatable: "npm:1.4.0"
-    typescript: "npm:7.0.2"
-  peerDependencies:
-    react: "*"
-    react-native: ">=0.70.0"
-  languageName: unknown
-  linkType: soft
 
 "react-native@npm:0.88.1":
   version: 0.88.1
