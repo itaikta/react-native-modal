@@ -4,7 +4,6 @@ import {
   DeviceEventEmitter,
   Dimensions,
   EmitterSubscription,
-  InteractionManager,
   KeyboardAvoidingView,
   Modal,
   NativeEventSubscription,
@@ -37,6 +36,11 @@ import {
   PresentationStyle,
 } from './types';
 import { BackHandler } from './back-handler.js';
+
+const InteractionManager: {
+  createInteractionHandle(): number;
+  clearInteractionHandle(handle: number): void;
+} = require('react-native').InteractionManager;
 
 // Override default react-native-animatable animations
 initializeAnimations();

@@ -1,19 +1,19 @@
 import {
-  BackHandlerStatic,
+  BackHandler as RNBackHandler,
   BackPressEventName,
-  NativeEventSubscription,
   Platform,
 } from 'react-native';
+
+type BackHandlerStatic = typeof RNBackHandler;
 
 const noopBackHandler: BackHandlerStatic = {
   exitApp() {},
   addEventListener(
     eventName: BackPressEventName,
-    handler: () => boolean | null | undefined,
-  ): NativeEventSubscription {
+    handler: (event: { type: string; timeStamp: number }) => boolean | undefined,
+  ) {
     return { remove: () => {} };
   },
-  removeEventListener: () => {},
 };
 
 export const BackHandler: BackHandlerStatic =

@@ -1,7 +1,4 @@
-### Announcements
-
-- 📣 We're looking for maintainers and contributors! See [#598](https://github.com/react-native-modal/react-native-modal/discussions/598)
-- 🙏 If you have a question, please [start a new discussion](https://github.com/react-native-modal/react-native-modal/discussions) instead of opening a new issue.
+Please find the [original here](https://github.com/react-native-modal/react-native-modal)
 
 # react-native-modal
 
