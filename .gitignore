@@ -1,10 +1,69 @@
-# OSX
-#
+# Dependencies
+node_modules/
+
+# Yarn 4
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# Build and test output
+dist/
+build/
+coverage/
+*.tsbuildinfo
+.cache/
+.tmp/
+.temp/
+
+# Logs
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# Package-manager lock files (Yarn is the project package manager)
+package-lock.json
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+.env*.local
+
+# macOS
 .DS_Store
 
-# Xcode
-#
-build/
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDEs and editors
+.idea/
+*.iml
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# React Native - Android
+.gradle/
+local.properties
+*.keystore
+!debug.keystore
+.cxx/
+
+# React Native - iOS
+xcuserdata/
+DerivedData/
+*.xccheckout
+*.moved-aside
+*.xcuserstate
 *.pbxuser
 !default.pbxuser
 *.mode1v3
@@ -13,42 +72,32 @@ build/
 !default.mode2v3
 *.perspectivev3
 !default.perspectivev3
-xcuserdata
-*.xccheckout
-*.moved-aside
-DerivedData
+xcshareddata/
+contents.xcworkspacedata
 *.hmap
 *.ipa
-*.xcuserstate
-xcshareddata
-contents.xcworkspacedata
+Pods/
+ios/.xcode.env.local
 
-# Android/IntelliJ
-#
-build/
-dist/
-.idea
-.gradle
-local.properties
-*.iml
+# React Native tooling
+.expo/
+.expo-shared/
+.metro-health-check*
+*.orig.*
+expo-env.d.ts
+web-build/
+/examples/expo-managed/android/
+/examples/expo-managed/ios/
+.kotlin/
+*.jks
+*.p8
+*.p12
+*.pem
+*.key
+*.mobileprovision
 
-# node.js
-#
-node_modules/
-npm-debug.log
-yarn-error.log
-package-lock.json
-
-# BUCK
+# Native/Java build tooling
 buck-out/
-\.buckd/
-*.keystore
-!debug.keystore
-
-# VS Code
-.vscode/*
-!.vscode/settings.json
-!.vscode/tasks.json
-!.vscode/launch.json
-!.vscode/extensions.json
+.buckd/
+vendor/
 
